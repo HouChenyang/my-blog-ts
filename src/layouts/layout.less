@@ -1,0 +1,56 @@
+// 掘金风格导航栏
+.header {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  background: #fff; // 掘金白色导航栏
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 6%); // 轻微阴影
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 64px;
+}
+
+.logo h4 {
+  margin: 0;
+  color: #007fff; // 掘金蓝色主色
+  font-weight: 600;
+}
+
+.menu {
+  flex: 1;
+  border-bottom: none !important;
+
+  :global(.ant-menu-item) {
+    font-size: 14px;
+    margin: 0 8px;
+    border-radius: 4px;
+    color: #4e5969 !important;
+  }
+
+  :global(.ant-menu-item-selected) {
+    background: #e8f3ff !important; // 掘金选中态浅蓝背景
+    color: #007fff !important; // 掘金蓝色
+  }
+
+  :global(.ant-menu-item:hover) {
+    color: #007fff !important;
+  }
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  background: transparent;
+}
+
+.footer {
+  text-align: center;
+  background: #fff;
+  border-top: 1px solid #f2f3f5;
+  padding: 20px 0;
+  font-size: 14px;
+  color: #86909c;
+  margin-top: 24px;
+}

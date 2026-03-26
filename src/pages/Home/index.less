@@ -1,0 +1,314 @@
+// 掘金风格核心样式
+.blogWrapper {
+  width: 100%;
+  background: #f7f8fa; // 掘金同款浅灰背景
+  min-height: calc(100vh - 64px);
+  padding: 24px 0;
+}
+
+// 核心容器（掘金同款宽度+居中）
+.blogContainer {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+// 左侧主内容区
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+// 顶部标签筛选栏（掘金同款）
+.tagFilterBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #fff;
+  border-radius: 6px;
+  flex-wrap: wrap;
+}
+
+.filterTag {
+  padding: 4px 12px;
+  font-size: 14px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #f2f3f5;
+  color: #666;
+
+  &:hover {
+    background: #e5e6eb;
+  }
+}
+
+.activeTag {
+  background: #007fff !important;
+  color: #fff !important;
+}
+
+// 文章列表
+.articleList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+// 文章卡片（掘金同款）
+.articleCard {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 6%);
+  transition: all 0.2s;
+  overflow: hidden;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 8%);
+    transform: translateY(-2px);
+  }
+}
+
+// 文章封面图
+.articleCover {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+// 文章头部
+.articleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding: 0 2px;
+}
+
+.categoryTag {
+  background: #e8f3ff;
+  color: #007fff;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.hotRibbon {
+  right: -2px;
+  top: 16px;
+}
+
+// 文章标题
+.articleTitle {
+  margin: 8px 0 12px !important;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1d2129;
+  line-height: 1.5;
+
+  &:hover {
+    color: #007fff;
+    cursor: pointer;
+  }
+}
+
+// 文章摘要
+.articleDesc {
+  margin: 0 0 16px !important;
+  color: #4e5969;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+// 文章底部
+.articleFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.articleTags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.articleTag {
+  background: #f2f3f5;
+  color: #666;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.articleMeta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.metaText {
+  font-size: 12px;
+  color: #86909c;
+  display: flex;
+  align-items: center;
+}
+
+// 右侧侧边栏
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+// 作者信息卡片
+.authorCard {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 6%);
+  padding: 20px;
+}
+
+.authorHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.authorAvatar {
+  border: 2px solid #f2f3f5;
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.authorName {
+  margin: 0 !important;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d2129;
+}
+
+.authorDesc {
+  font-size: 12px;
+  color: #86909c;
+  line-height: 1.4;
+}
+
+.sidebarDivider {
+  margin: 12px 0 !important;
+  background: #f2f3f5;
+}
+
+.authorStats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.statNum {
+  font-size: 16px;
+  color: #1d2129;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #86909c;
+}
+
+// 侧边栏模块（归档/热门标签）
+.sidebarModule {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 6%);
+  padding: 16px;
+}
+
+.moduleTitle {
+  margin: 0 0 12px !important;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d2129;
+}
+
+// 归档列表
+.archiveList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.archiveItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 13px;
+  color: #4e5969;
+  cursor: pointer;
+
+  &:hover {
+    color: #007fff;
+  }
+}
+
+.archiveMonth {
+  font-size: 13px;
+}
+
+.archiveBadge {
+  background: #f2f3f5;
+  color: #666;
+}
+
+// 热门标签列表
+.hotTagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hotTag {
+  background: #f2f3f5;
+  color: #666;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background: #e5e6eb;
+    color: #007fff;
+  }
+}
